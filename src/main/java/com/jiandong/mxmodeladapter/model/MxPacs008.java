@@ -9,6 +9,7 @@ public record MxPacs008(
 		MxHeader mxHeader,
 		String messageId, // "MsgId"
 		OffsetDateTime creationDateTime, // "CreDtTm"
+		String numOfTransactions, // "NbOfTxs"
 		String settlementMethod, // "SttlmMtd"
 		List<CreditTransferTransaction> creditTransferTransactions // "CdtTrfTxInf"
 ) implements IModel {

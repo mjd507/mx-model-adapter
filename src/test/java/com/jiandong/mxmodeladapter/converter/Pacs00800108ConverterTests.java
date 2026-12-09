@@ -45,9 +45,9 @@ class Pacs00800108ConverterTests {
 						false);
 
 		assertThat(pacs008).extracting(MxPacs008::messageId, MxPacs008::creationDateTime,
-						MxPacs008::settlementMethod)
+						MxPacs008::settlementMethod, MxPacs008::numOfTransactions)
 				.containsExactly("MSG202611240001", OffsetDateTime.parse("2026-11-24T17:14:00+09:00"),
-						"INDA");
+						"INDA", "1");
 
 		assertThat(pacs008.creditTransferTransactions())
 				.hasSize(1)
