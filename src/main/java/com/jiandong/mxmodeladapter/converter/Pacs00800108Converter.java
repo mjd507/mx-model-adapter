@@ -20,6 +20,7 @@ public interface Pacs00800108Converter extends ModelConverter<MxPacs00800108, Mx
 	@Mapping(target = "mxHeader", source = "appHdr")
 	@Mapping(target = "messageId", source = "FIToFICstmrCdtTrf.grpHdr.msgId")
 	@Mapping(target = "creationDateTime", source = "FIToFICstmrCdtTrf.grpHdr.creDtTm")
+	@Mapping(target = "numOfTransactions", source = "FIToFICstmrCdtTrf.grpHdr.nbOfTxs")
 	@Mapping(target = "settlementMethod", source = "FIToFICstmrCdtTrf.grpHdr.sttlmInf.sttlmMtd")
 	@Mapping(target = "creditTransferTransactions", source = "FIToFICstmrCdtTrf.cdtTrfTxInf")
 	MxPacs008 convert(MxPacs00800108 source);
