@@ -6,6 +6,7 @@ import java.nio.charset.StandardCharsets;
 
 import com.jiandong.mxmodeladapter.model.IModel;
 import com.jiandong.mxmodeladapter.model.MxPacs008;
+import com.jiandong.mxmodeladapter.model.MxPacs009;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.MethodSource;
 
@@ -16,7 +17,9 @@ class MxParserTests {
 	static Object[][] xmlResourceProvider() {
 		return new Object[][] {
 				{"/pacs008/pacs00800108.xml", MxPacs008.class},
-				{"/pacs008/pacs00800114.xml", MxPacs008.class}
+				{"/pacs008/pacs00800114.xml", MxPacs008.class},
+				{"/pacs009/pacs00900108.xml", MxPacs009.class},
+				{"/pacs009/pacs00900113.xml", MxPacs009.class},
 		};
 	}
 
