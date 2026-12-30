@@ -31,7 +31,7 @@ dependencies {
     implementation("com.prowidesoftware:pw-iso20022:SRU2025-10.4.2")
     implementation("org.mapstruct:mapstruct:1.6.3")
 
-    annotationProcessor("org.mapstruct:mapstruct-processor:1.6.3")
+    annotationProcessor("org.mapstruct:mapstruct-processor:1.7.0")
 
     testImplementation("org.junit.jupiter:junit-jupiter:6.1.3")
     testImplementation("org.assertj:assertj-core:3.27.7")
