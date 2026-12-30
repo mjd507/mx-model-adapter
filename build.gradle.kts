@@ -29,7 +29,7 @@ repositories {
 
 dependencies {
     implementation("com.prowidesoftware:pw-iso20022:SRU2025-10.4.2")
-    implementation("org.mapstruct:mapstruct:1.6.3")
+    implementation("org.mapstruct:mapstruct:1.7.0")
 
     annotationProcessor("org.mapstruct:mapstruct-processor:1.6.3")
 
